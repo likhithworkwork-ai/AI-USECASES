@@ -1,0 +1,7 @@
+pip install streamlit langchain-groq langchain-community langchain-core langchain-ollama faiss-cpu python-dotenv
+ollama pull mistral 
+ollama pull llama3.1
+pip install beautifulsoup4 requests
+GROQ_API_KEY=your_api_key_here
+ollama list
+ollama pull llama3.1

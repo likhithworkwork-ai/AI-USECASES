@@ -1,0 +1,9 @@
+Detected multi-package Node project.
+
+[.]
+npm install
+npm start
+
+[frontend]
+npm install
+npm start

@@ -1,0 +1,2 @@
+pip install langchain-ollama langchain-core
+ollama pull mistral

@@ -1,0 +1,3 @@
+Ollama - Installed in your system
+model -  to pulled from the ollama server (any Language transalation model )
+pip install transformers torch sentencepiece huggingface_hub

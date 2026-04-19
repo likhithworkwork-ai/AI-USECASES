@@ -1,0 +1,3 @@
+Runnable dir: C:\Users\Likhith\Documents\AI_Usecases\AgentGenerator_V2\outputs\generated_projects\requirements-document-c-users-likhith-desktop-ur_20260325_144130
+=== node project: . ===
+npm command not found in PATH.

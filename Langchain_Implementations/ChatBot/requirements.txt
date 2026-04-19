@@ -1,0 +1,7 @@
+langchain-core
+langchain-community
+langchain-groq
+python-dotenv
+streamlit
+
+pip install langchain langchain-groq python-dotenv streamlit

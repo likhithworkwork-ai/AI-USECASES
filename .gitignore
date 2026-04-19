@@ -1,0 +1,56 @@
+# Environment files
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Python cache and tooling
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# Windows-style Python environments
+Lib/
+lib/
+Scripts/
+Include/
+share/
+pyvenv.cfg
+
+# Frontend dependencies and build output
+node_modules/
+dist/
+build/
+.next/
+.nuxt/
+.svelte-kit/
+.parcel-cache/
+coverage/
+vite.svg
+*.tsbuildinfo
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# IDE and OS files
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db

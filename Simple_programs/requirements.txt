@@ -1,0 +1,8 @@
+#Requirements:
+spaCy: A Python library for NLP tasks.
+PyTextRank: A spaCy extension that implements the TextRank algorithm.
+!pip install spacy
+!python3 -m spacy download en_core_web_lg
+To install PyTextRank, run:
+
+!pip install pytextrank

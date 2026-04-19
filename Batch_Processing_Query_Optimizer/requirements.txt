@@ -1,0 +1,8 @@
+streamlit
+huggingface-hub
+pandas
+openpyxl
+plotly
+python-dotenv
+tenacity
+requests
